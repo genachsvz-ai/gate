@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "kzmod",
+  "version": "1.0.0",
+  "name": "Блок Казахстана",
+  "environment": "*",
+  "entrypoints": { "main": ["kz.mod.KzMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
